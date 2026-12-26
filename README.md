@@ -1,11 +1,15 @@
 # Hi, I'm Bình Phan
 
-I'm an **AI Research Engineer at VJ Technologies**, based in Da Nang, Vietnam. My work focuses on computer vision, multimodal learning, and deploying efficient AI models on resource-constrained devices.
+I'm an **AI Research Engineer at VJ Technologies**, based in Da Nang, Vietnam.
+
+I work on **large language models (LLMs)**, **automatic speech recognition (ASR)**, computer vision, and multimodal learning. I also deploy efficient AI models on devices with limited memory and computing power.
 
 Previously, I worked as a **Research Associate at Nanyang Technological University (NTU), Singapore**, developing [AI-powered smart glasses](https://binhphan.online/projects/) for visually impaired users.
 
 ## Research Interests
 
+- Large Language Models (LLMs)
+- Automatic Speech Recognition (ASR)
 - Computer Vision & Multimodal Deep Learning
 - Vision-Language Models & Generative AI
 - Edge AI, Model Compression & Acceleration
@@ -18,12 +22,6 @@ Previously, I worked as a **Research Associate at Nanyang Technological Universi
 - **Frameworks** · PyTorch, TensorFlow, OpenCV, ONNX
 - **Deployment** · NVIDIA Jetson, Intel NUC, Docker
 - **Optimization** · Quantization, Pruning, Dynamic Programming
-
-## Research & Writing
-
-**CITA 2024** · [Classifying products from images and text](https://link.springer.com/chapter/10.1007/978-3-031-74127-2_8). Our model reached **91.18% accuracy** across 16 categories.
-
-**Tutorials** · [INT8 quantization with ONNX Runtime](https://binhphan.online/blog/quantization/) · [Real-time inference on embedded devices](https://binhphan.online/blog/embedded-real-time/)
 
 ## Connect with Me
 
